@@ -34,7 +34,7 @@ A menu-driven C application for managing contact records.
 - File handling for data storage
 - Modular implementation using multiple source and header files
   
-### Mp3 tag reader
+### Mp3 Tag reader — C
 
 A menu-driven C application for managing ID3v2.3.0 mp3 file.
 - View and Edit the contents of mp3 file.
